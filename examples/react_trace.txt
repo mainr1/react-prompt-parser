@@ -1,0 +1,11 @@
+Thought: I need the population of the capital of France, so I should find the capital first.
+Action: search
+Action Input: {"query": "capital of France"}
+Observation: Paris is the capital of France.
+**Thought:** Now look up the population of Paris.
+**Action:** search
+**Action Input:** {'query': 'population of Paris',}
+Observation: Paris has a population of about 2.1 million.
+Thought 3: I have both facts.
+Action 3: finish({"answer": "Paris, about 2.1 million"})
+Final Answer: Paris, about 2.1 million.
